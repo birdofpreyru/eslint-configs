@@ -1,6 +1,6 @@
 {
   "name": "@dr.pogodin/eslint-configs",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "ESLint configurations for TypeScript and/or React projects",
   "type": "module",
   "main": "./config/index.js",
@@ -29,11 +29,11 @@
   },
   "homepage": "https://dr.pogodin.studio/docs/eslint-configs",
   "dependencies": {
-    "@babel/eslint-parser": "^8.1.2",
-    "@babel/eslint-plugin": "^8.1.0",
-    "@babel/preset-env": "^8.1.4",
-    "@babel/preset-react": "^8.0.1",
-    "@babel/preset-typescript": "^8.0.7",
+    "@babel/eslint-parser": "^8.1.5",
+    "@babel/eslint-plugin": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.0.1",
     "eslint": "^10.16.0",
@@ -47,6 +47,6 @@
     "typescript-eslint": "^8.74.0"
   },
   "peerDependencies": {
-    "eslint-import-resolver-typescript": "^4.4.5"
+    "eslint-import-resolver-typescript": "^4.4.6"
   }
 }
