@@ -15,7 +15,7 @@ This project is invisioned as a replacement for AirBnB ESLint configurations
 
 - Timely support of the latest ESLint and plugin releases.
 
-[![Sponsor](https://raw.githubusercontent.com/birdofpreyru/eslint-configs/master/.README/sponsor.svg)](https://github.com/sponsors/birdofpreyru)
+[![Sponsor via GitHub](https://raw.githubusercontent.com/birdofpreyru/eslint-configs/master/.README/sponsor-github.svg)](https://github.com/sponsors/birdofpreyru)
 
 ## Content
 - [Getting Started]
