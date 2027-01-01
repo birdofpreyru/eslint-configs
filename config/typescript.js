@@ -55,6 +55,7 @@ function newConfig({ noPerf } = {}) {
 
     '@typescript-eslint/no-unnecessary-parameter-property-assignment': 'error',
     '@typescript-eslint/no-unnecessary-qualifier': 'error',
+    '@typescript-eslint/no-unsafe-operand': 'error',
 
     // NOTE: Disables the base rule as it can report incorrect errors.
     'no-unused-private-class-members': 'off',
